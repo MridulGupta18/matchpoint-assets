@@ -11,6 +11,10 @@ Read by the MatchPoint Live app on every laptop, every 4 minutes and at start-up
   the "All in series" button plays them in name order, and the every-N-overs auto-promo
   rotates through them. Keep each under ~50 MB (GitHub's web upload limit is 25 MB per file;
   use `git push` for bigger ones, hard limit 100 MB).
+- **`choices.json`** — the names in the app's Venue and League dropdowns. To add one, open the
+  file on github.com, press the pencil, add a line like `"New Ground",` and commit. Every line
+  in a list ends with a comma except the last one. Type the name as it should read on the
+  stream. If the file has a mistake, the app says so and keeps the last good lists.
 - **`manifest.json`** — `sponsorSlideSeconds` (time per logo), `promoEveryOvers`.
 
 Public on purpose: the app reads it without credentials. Never put stream keys or
